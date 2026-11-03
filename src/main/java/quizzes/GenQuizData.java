@@ -18,6 +18,9 @@ public class GenQuizData {
             <p><b style='color:red'>Open whatever software tools - e.g. IntelliJ - you want to use BEFORE you start the test!</b></p> \
             <p style='color:red'>Otherwise you will lose test time while the tool(s) open! It could easily take 5mins or more to \
             open software if nobody has run it before on the machine you are using.</p> \
+            <p><b style='color:red'>Use Control-F (Command-F on a Mac) to search</b></p> \
+            <p style='color:red'>If you need to check if a complex answer matches the output of your code, you should copy the answer your code generates \
+            and use Control/Command-F to search for it in the question - do not try to manually check.</p> \
             <ul> \
             <li>Answer all the questions.</li> \
             <li>You can use the Canvas pages for CS-128 and online resources THAT ALREADY EXIST.</li> \
