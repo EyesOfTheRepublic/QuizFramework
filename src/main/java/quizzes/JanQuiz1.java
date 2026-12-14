@@ -2,9 +2,12 @@ package quizzes;
 
 import questiontypes.basic.Collatz;
 import questiontypes.basic.EvenSumRange;
+import questiontypes.basic.ProductOddRange;
+import questiontypes.basic.SumThreeFiveQuestion;
 import questiontypes.crypto.Encryption;
 import questiontypes.numbers.Fibonacci;
 import questiontypes.numbers.McqFactors;
+import questiontypes.numbers.PythTriplets;
 import quizframework.McqQuestion;
 import quizframework.Quiz;
 
@@ -23,21 +26,21 @@ public class JanQuiz1 {
         Quiz quiz = new Quiz(String.format(GenQuizData.TITLE, QUIZ_NUM),
                 GenQuizData.PRE_AMBLE);
 
-        McqQuestion collatz = new Collatz();
-        collatz.createQuestion(GenQuizData.NUM_ANSWERS);
-        quiz.addQuestion(collatz);
+        McqQuestion productOddRange = new ProductOddRange();
+        productOddRange.createQuestion(GenQuizData.NUM_ANSWERS);
+        quiz.addQuestion(productOddRange);
 
-        McqQuestion evenSumRange = new EvenSumRange();
-        evenSumRange.createQuestion(GenQuizData.NUM_ANSWERS);
-        quiz.addQuestion(evenSumRange);
+        McqQuestion sumThreeFive = new SumThreeFiveQuestion();
+        sumThreeFive.createQuestion(GenQuizData.NUM_ANSWERS);
+        quiz.addQuestion(sumThreeFive);
 
         McqQuestion factors = new McqFactors();
         factors.createQuestion(GenQuizData.NUM_ANSWERS);
         quiz.addQuestion(factors);
 
-        McqQuestion fibonacci = new Fibonacci();
-        fibonacci.createQuestion(GenQuizData.NUM_ANSWERS);
-        quiz.addQuestion(fibonacci);
+        McqQuestion pythTriplets = new PythTriplets();
+        pythTriplets.createQuestion(GenQuizData.NUM_ANSWERS);
+        quiz.addQuestion(pythTriplets);
 
         McqQuestion encryption = new Encryption();
         encryption.createQuestion(GenQuizData.NUM_ANSWERS);

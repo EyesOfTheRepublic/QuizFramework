@@ -18,8 +18,9 @@ public class GenQuizData {
             <p><b style='color:red'>Open whatever software tools - e.g. IntelliJ - you want to use BEFORE you start the test!</b></p> \
             <p style='color:red'>Otherwise you will lose test time while the tool(s) open! It could easily take 5mins or more to \
             open software if nobody has run it before on the machine you are using.</p> \
-            <p><b style='color:red'>Use Control-F (Command-F on a Mac) to search</b></p> \
-            <p style='color:red'>If you need to check if a complex answer matches the output of your code, you should copy the answer your code generates \
+            <p><b style='color:red'>You can use Control-F (Command-F on a Mac) to search if you want to check that the answer from \
+            your code matches one of the answers in the question: </b> \
+            If you need to check if a complex answer matches the output of your code, you should copy the answer your code generates \
             and use Control/Command-F to search for it in the question - do not try to manually check.</p> \
             <ul> \
             <li>Answer all the questions.</li> \
@@ -49,18 +50,14 @@ public class GenQuizData {
             in the In-Class Test Information module on Canvas.</p> \
             <em>Remember to cut-and-paste long strings - do not try to type them in.</em>\
             <h3>Numbers</h3> \
-            <p><em>Depending on the specific questions in your tests,</em> the following information may be useful (note that not \
-            all tests will include all of these):</p> \
+            <p><em>Depending on the specific questions in your tests,</em> the following information may be useful:</p> \
             <ul> \
-            <li>A Prime Number is a number with no factors other than 1 and itself.</li> \
-            <li>A Pythagorean Triple is a set of three numbers <kbd>{a, b, c} such that a*a + b*b == c*c</kbd></li> \
             <li>A Factor <kbd>x</kbd> of a number <kbd>y</kbd> is a number such that <kbd>y/x</kbd> is an integer - that is, \
             in Java: <kbd>x % y == 0</kbd></li> \
-            <li>A Fibonacci Number is a number <kbd>Fib(n)</kbd> such that <kbd>Fib(0) = Fib(1) = 1</kbd>, and \
-            <kbd>Fib(n) = Fib(n-1) + Fib(n-2)</kbd> for <kbd>n>1</kbd></li> \
+            <li>A Pythagorean Triple is a set of three numbers <kbd>{a, b, c} such that a*a + b*b == c*c</kbd></li> \
             </ul> \
             <h3>Encryption/Decryption</h3>\
-            You will most easily be able to solve the Transposition Cypher problems using two-dimensional arrays. \
+            You will most easily be able to solve the Transposition Cypher problem using two-dimensional arrays. \
             This code may be useful for debugging.</p> \
             <pre>\
             /*<br/>\
